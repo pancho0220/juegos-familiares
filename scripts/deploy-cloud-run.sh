@@ -61,6 +61,7 @@ fi
 echo "Desplegando '${SERVICE_NAME}' en proyecto '${PROJECT}' (${REGION})..."
 
 gcloud run deploy "$SERVICE_NAME" \
+  --quiet \
   --project "$PROJECT" \
   --region "$REGION" \
   --source . \
