@@ -4,6 +4,8 @@ import { createWordDeck } from '../src/engines/wordDeckEngine';
 import {
   advanceMovieTurn,
   createInitialMovieRound,
+  getRelayStepDurationSec,
+  getRelayStepRole,
   pickMovieForTurn,
   sanitizeRestoredMovieState,
 } from '../src/engines/movieRoundEngine';
@@ -154,6 +156,48 @@ describe('movieRoundEngine', () => {
       currentMovieId: 'n1',
     });
     expect(restored.status).toBe('HIDDEN');
+  });
+
+  it('asigna tiempos X/Y/Z según posición de relevo (2 y 5 personas) y migra estados legacy sin memberCount', () => {
+    const timings = { firstActorSec: 25, relayActorSec: 15, finalGuessSec: 25 };
+
+    // Equipo de 2 personas: 1.ª actúa (X), 2.ª adivina (Z), sin relevos intermedios
+    expect(getRelayStepRole(1, 2)).toBe('first');
+    expect(getRelayStepRole(2, 2)).toBe('final');
+    expect(getRelayStepDurationSec(1, 2, timings)).toBe(25);
+    expect(getRelayStepDurationSec(2, 2, timings)).toBe(25);
+
+    // Equipo de 5 personas: 1->X(25), 2..4->Y(15), 5->Z(25)
+    expect([1, 2, 3, 4, 5].map((s) => getRelayStepDurationSec(s, 5, timings))).toEqual([25, 15, 15, 15, 25]);
+
+    const customRound = createInitialMovieRound(
+      [
+        { teamName: 'Primos', memberCount: 3 },
+        { teamName: 'Tíos', memberCount: 6 },
+      ],
+      2,
+      'adulto',
+    );
+    expect(customRound.teams.map((t) => t.memberCount)).toEqual([3, 6]);
+    expect(customRound.relayStep).toBe(1);
+
+    // Retrocompatibilidad con active_state.json guardado antes del feature de relevos
+    const legacyState = {
+      status: 'ACTING_HIDDEN' as const,
+      teams: [
+        { id: 'team-1', teamName: 'A', score: 1 },
+        { id: 'team-2', teamName: 'B', score: 0 },
+      ],
+      attemptsPerTeam: 3,
+      currentTeamIdx: 0,
+      currentAttempt: 1,
+      usedMovieIds: ['m1'],
+      currentMovieId: 'm1',
+      currentDifficulty: 'adulto' as const,
+    };
+    const migrated = sanitizeRestoredMovieState(legacyState);
+    expect(migrated.teams.every((t) => t.memberCount === 4)).toBe(true);
+    expect(migrated.relayStep).toBe(1);
   });
 });
 

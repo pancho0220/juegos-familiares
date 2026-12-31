@@ -12,7 +12,12 @@
   "movieGuess": {
     "swapWindowSec": 60,
     "defaultAttempts": 3,
-    "defaultDifficulty": "adulto"
+    "defaultDifficulty": "adulto",
+    "firstActorSec": 25,
+    "relayActorSec": 15,
+    "finalGuessSec": 25,
+    "defaultTeamSize": 4,
+    "melodyEnabled": true
   },
   "bingo": {
     "defaultMaxNumber": 90,

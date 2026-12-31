@@ -268,37 +268,124 @@ describe('API REST CRUD (Fase 1)', () => {
     expect(missing.body.error.code).toBe('AUDIO_NOT_FOUND');
   });
 
-  it('protege rutas con Basic Auth solo cuando está configurado y deja /healthz abierto', async () => {
+  it('valida y guarda nuevos tiempos de relevo en movieGuess y conserva settings previos', async () => {
+    const app = createApp({
+      store,
+      audioDir: path.join(tmpDir, 'audio'),
+      clientDistDir: path.join(tmpDir, 'dist'),
+    });
+
+    // Verifica que defaults de relevo se rellenaron automáticamente aunque defaults/settings.json fuera legacy
+    const initial = await request(app).get('/api/settings').expect(200);
+    expect(initial.body.movieGuess.firstActorSec).toBe(25);
+    expect(initial.body.movieGuess.relayActorSec).toBe(15);
+    expect(initial.body.movieGuess.finalGuessSec).toBe(25);
+    expect(initial.body.movieGuess.defaultTeamSize).toBe(4);
+    expect(initial.body.movieGuess.melodyEnabled).toBe(true);
+
+    await request(app)
+      .put('/api/settings')
+      .send({ movieGuess: { firstActorSec: 2 } })
+      .expect(400);
+
+    const updated = await request(app)
+      .put('/api/settings')
+      .send({
+        movieGuess: {
+          firstActorSec: 30,
+          relayActorSec: 12,
+          finalGuessSec: 20,
+          defaultTeamSize: 5,
+          melodyEnabled: false,
+        },
+      })
+      .expect(200);
+
+    expect(updated.body.movieGuess.firstActorSec).toBe(30);
+    expect(updated.body.movieGuess.relayActorSec).toBe(12);
+    expect(updated.body.movieGuess.finalGuessSec).toBe(20);
+    expect(updated.body.movieGuess.defaultTeamSize).toBe(5);
+    expect(updated.body.movieGuess.melodyEnabled).toBe(false);
+    expect(updated.body.movieGuess.swapWindowSec).toBe(60);
+  });
+
+  it('mantiene sesión con JWT en cookie HttpOnly hasta expiración y deja local abierto si no hay password', async () => {
     const audioDir = path.join(tmpDir, 'audio');
     await fs.mkdir(audioDir, { recursive: true });
     await fs.writeFile(path.join(audioDir, '001.mp3'), Buffer.alloc(4096, 0x42));
 
+    // Modo local (sin auth) -> abierto
+    const openApp = createApp({
+      store,
+      audioDir,
+      clientDistDir: path.join(tmpDir, 'dist'),
+      auth: null,
+      now: () => currentNow,
+    });
+    const openStatus = await request(openApp).get('/api/auth/status').expect(200);
+    expect(openStatus.body).toEqual({ authEnabled: false, authenticated: true });
+
+    // Modo Cloud (con JWT)
     const app = createApp({
       store,
       audioDir,
       clientDistDir: path.join(tmpDir, 'dist'),
-      basicAuth: { user: 'familia', password: 'fiesta:2027' },
+      auth: {
+        user: 'familia',
+        password: 'fiesta:2027',
+        jwtSecret: 'semilla-super-secreta',
+        jwtTtlHours: 2,
+      },
+      now: () => currentNow,
     });
 
-    // Sonda de Cloud Run siempre accesible sin credenciales
-    const healthz = await request(app).get('/healthz').expect(200);
-    expect(healthz.body).toEqual({ ok: true });
+    await request(app).get('/healthz').expect(200);
 
-    // Sin credenciales -> 401 con WWW-Authenticate
-    const noAuth = await request(app).get('/api/settings').expect(401);
-    expect(noAuth.headers['www-authenticate']).toContain('Basic');
-    expect(noAuth.body.error.code).toBe('UNAUTHORIZED');
+    const beforeLogin = await request(app).get('/api/auth/status').expect(200);
+    expect(beforeLogin.body).toEqual({ authEnabled: true, authenticated: false });
 
+    await request(app).get('/api/settings').expect(401);
     await request(app).get('/audio/bingo/001.mp3').expect(401);
 
-    // Contraseña incorrecta -> 401
-    await request(app).get('/api/settings').auth('familia', 'incorrecta').expect(401);
+    // Credenciales inválidas -> 401
+    await request(app)
+      .post('/api/auth/login')
+      .send({ user: 'familia', password: 'incorrecta' })
+      .expect(401);
 
-    // Credenciales válidas (incluyendo ':' en la contraseña) -> 200
-    const okApi = await request(app).get('/api/settings').auth('familia', 'fiesta:2027').expect(200);
-    expect(okApi.body.wordGuess.baseDurationSec).toBe(60);
+    // Login exitoso -> cookie HttpOnly; SameSite=Lax con JWT
+    const loginRes = await request(app)
+      .post('/api/auth/login')
+      .send({ user: 'familia', password: 'fiesta:2027' })
+      .expect(200);
+    expect(loginRes.body.ok).toBe(true);
+    expect(loginRes.body.user).toBe('familia');
+    expect(typeof loginRes.body.expiresAt).toBe('number');
 
-    await request(app).get('/audio/bingo/001.mp3').auth('familia', 'fiesta:2027').expect(200);
+    const setCookie = loginRes.headers['set-cookie']?.[0] ?? '';
+    expect(setCookie).toContain('juegos_session=');
+    expect(setCookie).toContain('HttpOnly');
+    expect(setCookie).toContain('SameSite=Lax');
+
+    // Con la cookie JWT vigente -> acceso a status, API y audios sin re-loguear
+    const afterLogin = await request(app)
+      .get('/api/auth/status')
+      .set('Cookie', setCookie)
+      .expect(200);
+    expect(afterLogin.body.authenticated).toBe(true);
+    expect(afterLogin.body.user).toBe('familia');
+
+    await request(app).get('/api/settings').set('Cookie', setCookie).expect(200);
+    await request(app).get('/audio/bingo/001.mp3').set('Cookie', setCookie).expect(200);
+
+    // Al avanzar el reloj más allá de 2 horas -> JWT expira y vuelve a pedir login
+    currentNow += 2 * 3_600_000 + 5_000;
+    const expiredStatus = await request(app)
+      .get('/api/auth/status')
+      .set('Cookie', setCookie)
+      .expect(200);
+    expect(expiredStatus.body).toEqual({ authEnabled: true, authenticated: false });
+    await request(app).get('/api/settings').set('Cookie', setCookie).expect(401);
   });
 
   it('loadRuntimeConfig mantiene defaults locales seguros y prioriza entorno sobre .env', async () => {
@@ -306,21 +393,26 @@ describe('API REST CRUD (Fase 1)', () => {
     expect(localDefaults.host).toBe('127.0.0.1');
     expect(localDefaults.port).toBe(4027);
     expect(localDefaults.dataDir).toBe(path.join(tmpDir, 'server', 'data'));
-    expect(localDefaults.basicAuth).toBeNull();
+    expect(localDefaults.auth).toBeNull();
 
     await fs.writeFile(
       path.join(tmpDir, '.env'),
-      'HOST=0.0.0.0\nPORT=8080\nDATA_DIR=/mnt/data\nACCESS_USER=invitados\nACCESS_PASSWORD="clave-secreta"\n',
+      'HOST=0.0.0.0\nPORT=8080\nDATA_DIR=/mnt/data\nACCESS_USER=invitados\nACCESS_PASSWORD="clave-secreta"\nJWT_SECRET=mi-semilla\nJWT_TTL_HOURS=48\n',
     );
     const fromEnvFile = loadRuntimeConfig(tmpDir, {});
     expect(fromEnvFile.host).toBe('0.0.0.0');
     expect(fromEnvFile.port).toBe(8080);
     expect(fromEnvFile.dataDir).toBe('/mnt/data');
-    expect(fromEnvFile.basicAuth).toEqual({ user: 'invitados', password: 'clave-secreta' });
+    expect(fromEnvFile.auth).toEqual({
+      user: 'invitados',
+      password: 'clave-secreta',
+      jwtSecret: 'mi-semilla',
+      jwtTtlHours: 48,
+    });
 
     // process.env tiene prioridad sobre .env
     const overridden = loadRuntimeConfig(tmpDir, { HOST: '127.0.0.1', ACCESS_PASSWORD: '' });
     expect(overridden.host).toBe('127.0.0.1');
-    expect(overridden.basicAuth).toBeNull();
+    expect(overridden.auth).toBeNull();
   });
 });

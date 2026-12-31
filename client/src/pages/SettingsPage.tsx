@@ -315,6 +315,90 @@ export function SettingsPage({ settings, onSettingsUpdated }: SettingsPageProps)
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 22 }}>
           <div className="slider-2a">
             <div className="slider-2a-head">
+              <span>Tiempo 1.ª persona (piensa y actúa)</span>
+              <span className="slider-2a-badge">{draft.movieGuess.firstActorSec} s</span>
+            </div>
+            <input
+              type="range"
+              className="range-gold"
+              min={5}
+              max={90}
+              step={5}
+              value={draft.movieGuess.firstActorSec}
+              onChange={(e) =>
+                setDraft({
+                  ...draft,
+                  movieGuess: { ...draft.movieGuess, firstActorSec: Number(e.target.value) },
+                })
+              }
+            />
+          </div>
+
+          <div className="slider-2a">
+            <div className="slider-2a-head">
+              <span>Tiempo personas intermedias (relevo)</span>
+              <span className="slider-2a-badge">{draft.movieGuess.relayActorSec} s</span>
+            </div>
+            <input
+              type="range"
+              className="range-gold"
+              min={5}
+              max={60}
+              step={5}
+              value={draft.movieGuess.relayActorSec}
+              onChange={(e) =>
+                setDraft({
+                  ...draft,
+                  movieGuess: { ...draft.movieGuess, relayActorSec: Number(e.target.value) },
+                })
+              }
+            />
+          </div>
+
+          <div className="slider-2a">
+            <div className="slider-2a-head">
+              <span>Tiempo última persona (adivina)</span>
+              <span className="slider-2a-badge">{draft.movieGuess.finalGuessSec} s</span>
+            </div>
+            <input
+              type="range"
+              className="range-gold"
+              min={5}
+              max={90}
+              step={5}
+              value={draft.movieGuess.finalGuessSec}
+              onChange={(e) =>
+                setDraft({
+                  ...draft,
+                  movieGuess: { ...draft.movieGuess, finalGuessSec: Number(e.target.value) },
+                })
+              }
+            />
+          </div>
+
+          <div className="slider-2a">
+            <div className="slider-2a-head">
+              <span>Integrantes por equipo por defecto</span>
+              <span className="slider-2a-badge">{draft.movieGuess.defaultTeamSize} personas</span>
+            </div>
+            <input
+              type="range"
+              className="range-gold"
+              min={2}
+              max={15}
+              step={1}
+              value={draft.movieGuess.defaultTeamSize}
+              onChange={(e) =>
+                setDraft({
+                  ...draft,
+                  movieGuess: { ...draft.movieGuess, defaultTeamSize: Number(e.target.value) },
+                })
+              }
+            />
+          </div>
+
+          <div className="slider-2a">
+            <div className="slider-2a-head">
               <span>Ventana para cambiar película desconocida</span>
               <span className="slider-2a-badge">{draft.movieGuess.swapWindowSec} s</span>
             </div>
@@ -364,6 +448,21 @@ export function SettingsPage({ settings, onSettingsUpdated }: SettingsPageProps)
               }
             />
           </div>
+
+          <label style={{ display: 'flex', alignItems: 'center', gap: 12, cursor: 'pointer', fontSize: 16 }}>
+            <input
+              type="checkbox"
+              checked={draft.movieGuess.melodyEnabled}
+              onChange={(e) =>
+                setDraft({
+                  ...draft,
+                  movieGuess: { ...draft.movieGuess, melodyEnabled: e.target.checked },
+                })
+              }
+              style={{ width: 20, height: 20, accentColor: 'var(--gold)' }}
+            />
+            <span>Reproducir melodía M1 (acelerada en últimos 5 s) durante la actuación</span>
+          </label>
         </div>
 
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 12, paddingTop: 12, borderTop: '1px solid rgba(255,255,255,0.08)' }}>

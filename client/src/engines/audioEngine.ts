@@ -13,6 +13,11 @@ class AudioEngine {
   private playEpoch = 0;
   private lastPlayedNumber: number | null = null;
 
+  // Melodía M1-B (Concurso Clásico con aceleración progresiva en los últimos 5 s)
+  private relayMelodyTimer: number | null = null;
+  private relayMelodyEpoch = 0;
+  private relayMelodyGain: GainNode | null = null;
+
   private ensureContext(): AudioContext | null {
     if (typeof window === 'undefined') return null;
     const AudioCtx =
@@ -137,6 +142,141 @@ class AudioEngine {
     this.playTone(659.25, 0.15, 'triangle', 0.24, 0.16);
     this.playTone(783.99, 0.15, 'triangle', 0.24, 0.32);
     this.playTone(1046.5, 0.35, 'triangle', 0.28, 0.48);
+  }
+
+  // ==================== MELODÍA M1-B PROGRESIVA (ADIVINA LA PELÍCULA) ====================
+
+  private playRelayNote(
+    ctx: AudioContext,
+    dest: AudioNode,
+    freq: number,
+    start: number,
+    dur: number,
+    type: OscillatorType,
+    peak: number,
+    cutoff: number,
+  ): void {
+    const osc = ctx.createOscillator();
+    const filt = ctx.createBiquadFilter();
+    const g = ctx.createGain();
+    osc.type = type;
+    osc.frequency.setValueAtTime(freq, start);
+    filt.type = 'lowpass';
+    filt.frequency.setValueAtTime(cutoff, start);
+    g.gain.setValueAtTime(0.0001, start);
+    g.gain.linearRampToValueAtTime(peak, start + 0.01);
+    g.gain.exponentialRampToValueAtTime(0.0001, start + dur);
+    osc.connect(filt);
+    filt.connect(g);
+    g.connect(dest);
+    osc.start(start);
+    osc.stop(start + dur + 0.025);
+  }
+
+  private playRelayTick(ctx: AudioContext, dest: AudioNode, start: number, accent: boolean, urgent: boolean): void {
+    const osc = ctx.createOscillator();
+    const g = ctx.createGain();
+    osc.type = 'sine';
+    osc.frequency.setValueAtTime(accent ? (urgent ? 1560 : 1320) : urgent ? 1040 : 880, start);
+    osc.frequency.exponentialRampToValueAtTime(accent ? 640 : 440, start + 0.032);
+    g.gain.setValueAtTime(0.0001, start);
+    g.gain.linearRampToValueAtTime(accent ? (urgent ? 0.22 : 0.16) : 0.1, start + 0.004);
+    g.gain.exponentialRampToValueAtTime(0.0001, start + 0.042);
+    osc.connect(g);
+    g.connect(dest);
+    osc.start(start);
+    osc.stop(start + 0.05);
+  }
+
+  /**
+   * Inicia la melodía M1-B (Concurso Clásico) con aceleración progresiva en los últimos 5 s:
+   * - > 5 s: 118 BPM
+   * - <= 5 s: acelera gradualmente de 126 BPM hasta 170 BPM (+2/+3 semitonos)
+   */
+  startRelayMelody(getRemainingMs: () => number): void {
+    this.stopRelayMelody();
+    const ctx = this.ensureContext();
+    if (!ctx) return;
+
+    const myEpoch = this.relayMelodyEpoch;
+    const bus = ctx.createGain();
+    bus.gain.setValueAtTime(0.3, ctx.currentTime);
+    bus.connect(ctx.destination);
+    this.relayMelodyGain = bus;
+
+    const mel = [64, 67, 71, 67, 69, 72, 71, 67, 64, 67, 74, 71, 69, 67, 66, 67];
+    const bass = [48, null, 55, null, 50, null, 55, null, 48, null, 55, null, 50, null, 55, null];
+    const midiToFreq = (m: number) => 440 * Math.pow(2, (m - 69) / 12);
+
+    let stepIdx = 0;
+
+    const scheduleStep = () => {
+      if (myEpoch !== this.relayMelodyEpoch) return;
+      const remainingMs = Math.max(0, getRemainingMs());
+      if (remainingMs <= 0) {
+        this.stopRelayMelody();
+        return;
+      }
+
+      const urgent = remainingMs <= 5000;
+      let bpm = 118;
+      let shift = 0;
+      if (urgent) {
+        const progress = 1 - remainingMs / 5000;
+        bpm = 126 + progress * 44; // 126 -> 170 BPM
+        shift = progress > 0.5 ? 3 : 2;
+      }
+
+      const now = ctx.currentTime + 0.015;
+      const s = stepIdx;
+      stepIdx += 1;
+
+      const n = mel[s % mel.length];
+      const b = bass[s % bass.length];
+      const dur = urgent ? 0.13 : 0.17;
+
+      if (s % 2 === 0) {
+        this.playRelayTick(ctx, bus, now, s % 4 === 0, urgent);
+      }
+      if (n !== null) {
+        this.playRelayNote(ctx, bus, midiToFreq(n + shift), now, dur, 'sine', urgent ? 0.27 : 0.23, urgent ? 3400 : 2800);
+      }
+      if (b !== null) {
+        this.playRelayNote(ctx, bus, midiToFreq(b + shift), now, dur + 0.06, 'triangle', 0.22, 950);
+      }
+
+      const stepMs = Math.round((60 / bpm / 2) * 1000);
+      this.relayMelodyTimer = window.setTimeout(scheduleStep, stepMs);
+    };
+
+    scheduleStep();
+  }
+
+  /** Detiene inmediatamente la melodía M1-B con fade-out ultrarrápido de 25 ms */
+  stopRelayMelody(): void {
+    this.relayMelodyEpoch += 1;
+    if (this.relayMelodyTimer !== null) {
+      window.clearTimeout(this.relayMelodyTimer);
+      this.relayMelodyTimer = null;
+    }
+    if (this.relayMelodyGain && this.ctx) {
+      const bus = this.relayMelodyGain;
+      this.relayMelodyGain = null;
+      try {
+        const t = this.ctx.currentTime;
+        bus.gain.cancelScheduledValues(t);
+        bus.gain.setTargetAtTime(0.0001, t, 0.01);
+        window.setTimeout(() => {
+          try {
+            bus.disconnect();
+          } catch {
+            // ignore
+          }
+        }, 60);
+      } catch {
+        // ignore
+      }
+    }
   }
 
   // ==================== FASE 3: BINGO (Tubería única AudioContext + 5 AudioBuffer) ====================

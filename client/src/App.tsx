@@ -9,6 +9,7 @@ import { DictionariesPage } from './pages/DictionariesPage';
 import { WordGuessPage } from './pages/WordGuessPage';
 import { MovieGuessPage } from './pages/MovieGuessPage';
 import { BingoPage } from './pages/BingoPage';
+import { LoginPage } from './pages/LoginPage';
 
 const DEFAULT_SETTINGS: SettingsFile = {
   schemaVersion: 1,
@@ -25,6 +26,11 @@ const DEFAULT_SETTINGS: SettingsFile = {
     swapWindowSec: 60,
     defaultAttempts: 3,
     defaultDifficulty: 'adulto',
+    firstActorSec: 25,
+    relayActorSec: 15,
+    finalGuessSec: 25,
+    defaultTeamSize: 4,
+    melodyEnabled: true,
   },
   bingo: {
     defaultMaxNumber: 90,
@@ -78,6 +84,7 @@ class ErrorBoundary extends Component<{ children: ReactNode; onReset: () => void
 export function App() {
   const [path, setPath] = useState<RoutePath>(() => resolvePath(window.location.pathname));
   const [settings, setSettings] = useState<SettingsFile>(DEFAULT_SETTINGS);
+  const [authState, setAuthState] = useState<'checking' | 'login_required' | 'ready'>('checking');
   const [loadError, setLoadError] = useState<string | null>(null);
   const [inActiveGameplay, setInActiveGameplay] = useState(false);
   const [burstNonce, setBurstNonce] = useState(0);
@@ -103,18 +110,51 @@ export function App() {
       const s = await api.getSettings();
       setSettings(s);
       setLoadError(null);
+      setAuthState('ready');
     } catch (err) {
-      setLoadError(err instanceof ApiError ? err.message : 'No se pudo conectar con el servidor local.');
+      if (err instanceof ApiError && err.status === 401) {
+        setAuthState('login_required');
+        return;
+      }
+      setLoadError(err instanceof ApiError ? err.message : 'No se pudo conectar con el servidor.');
+      setAuthState('ready');
     }
   }, []);
 
-  useEffect(() => {
-    void loadSettings();
+  const checkAuthAndBoot = useCallback(async () => {
+    try {
+      const status = await api.getAuthStatus();
+      if (status.authEnabled && !status.authenticated) {
+        setAuthState('login_required');
+        return;
+      }
+    } catch {
+      // Si falla /api/auth/status (red caída), caer al flujo normal con mensaje de error
+    }
+    await loadSettings();
   }, [loadSettings]);
+
+  useEffect(() => {
+    void checkAuthAndBoot();
+  }, [checkAuthAndBoot]);
 
   const triggerCelebration = useCallback(() => {
     setBurstNonce((n) => n + 1);
   }, []);
+
+  if (authState === 'checking') {
+    return (
+      <div className="stage-root" style={{ alignItems: 'center', justifyContent: 'center' }}>
+        <div className="panel" style={{ padding: '28px 36px', color: 'var(--gold)' }}>
+          Cargando Juegos de Fin de Año 2027...
+        </div>
+      </div>
+    );
+  }
+
+  if (authState === 'login_required') {
+    return <LoginPage onAuthenticated={() => void loadSettings()} />;
+  }
 
   return (
     <ErrorBoundary onReset={() => navigate('/')}>

@@ -464,3 +464,26 @@ export interface HealthStatus {
      - **CUJ 2 (Fase 2)**: ronda de *Adivina la película* (3 equipos × 3 intentos) cambiando dificultad por turno, cambio dentro del minuto y bloqueo al vencer, edición de marcador y `Cmd+R` restaurando cortina `HIDDEN`.
      - **CUJ 3 (Fase 3)**: partida de *Bingo* (`1–90`), campanilla + voz `DaliaNeural` sin recortes iniciales en HDMI, pausa con cuadrícula ordenada + últimos 5 números, "Repetir último audio" y `Cmd+R` restaurando en `PAUSED`.
      - **CUJ 4 (Administración)**: alta rápida en Diccionarios manteniendo la lista oculta, comprobación de "Estado del sistema", reinicio del servidor verificando persistencia y ejecución de "Limpiar marcadores" y "Borrar historial 24 h".
+
+
+---
+
+## Anexo de Actualizaciones Post-Aprobación (2026-12-31)
+
+1. **Modos simplificados a 2 niveles y contenido ampliado**:
+   - Los 3 niveles originales (`Fácil / Medio / Difícil`) se simplificaron a **`Niño`** (`+20 s` en *Adivina la palabra*) y **`Adulto`** con migración automática en `JsonStore.init()`.
+   - Diccionario general ampliado a **500 palabras/frases** (`200 Niño`, `300 Adulto`) y catálogo de películas ampliado a **108 títulos** (`40 Niño`, `68 Adulto`).
+   - Cuenta regresiva *"¡Dale vuelta!"* configurable con default `5 s`; en *Adivina la película*, límite de **2 cambios de película por turno** y recordatorio *"Sin emitir palabras ni sonidos"*.
+2. **Temporizador por relevos en Adivina la película (`feature/movie-relay-timer`)**:
+   - Cada equipo define su cantidad de integrantes (`2` a `20`, default `4`, editable al inicio y durante la ronda).
+   - Al entrar a `ACTING_HIDDEN`, corre un temporizador por persona con valores configurables en `settings.movieGuess`:
+     - **1.ª persona** (piensa y actúa): `firstActorSec` (default `25 s`).
+     - **Personas intermedias** (relevo de mímica): `relayActorSec` (default `15 s`).
+     - **Última persona** (adivina): `finalGuessSec` (default `25 s`).
+   - Indicador visual **`Van # / #`** con pasos numerados y botón manual **"Siguiente persona"** para avanzar antes si el relevo fue rápido.
+   - Melodía de fondo **M1 (Concurso Clásico)** sintetizada en Web Audio con **aceleración progresiva en los últimos 5 s** (126 → 170 BPM) y campana doble al llegar a `0`, con botón de silenciar en pantalla y preferencia `melodyEnabled`.
+   - Retrocompatibilidad garantizada con `settings.json` y `active_state.json` existentes en Cloud Storage (`mergeSettingsDefaults` + `sanitizeRestoredMovieState`).
+3. **Despliegue en Google Cloud Run y sesión con JWT**:
+   - Configuración opcional por variables de entorno (`HOST`, `PORT`, `DATA_DIR`, `ACCESS_USER`, `ACCESS_PASSWORD`, `JWT_SECRET`, `JWT_TTL_HOURS`) sin afectar la operación local (`127.0.0.1:4027`, sin contraseña).
+   - Cuando `ACCESS_PASSWORD` está definida, se activa una pantalla de acceso 2027 y sesión basada en **JWT HS256** (sin dependencias externas) con expiración `exp` almacenado en cookie `HttpOnly; SameSite=Lax` (`Secure` en HTTPS), protegiendo `/api/*` y `/audio/*`.
+   - Persistencia en Cloud Run mediante volumen Cloud Storage FUSE (`DATA_DIR=/mnt/data`, `--max-instances=1`).

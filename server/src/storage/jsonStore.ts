@@ -49,6 +49,11 @@ const FALLBACK_DEFAULTS: StoreDomains = {
       swapWindowSec: 60,
       defaultAttempts: 3,
       defaultDifficulty: 'adulto',
+      firstActorSec: 25,
+      relayActorSec: 15,
+      finalGuessSec: 25,
+      defaultTeamSize: 4,
+      melodyEnabled: true,
     },
     bingo: {
       defaultMaxNumber: 90,
@@ -122,7 +127,8 @@ export class JsonStore {
       }
 
       if (domain === 'settings') {
-        const merged = mergeSettingsDefaults(def as SettingsFile, loaded as Partial<SettingsFile>);
+        const baseDef = mergeSettingsDefaults(FALLBACK_DEFAULTS.settings, def as Partial<SettingsFile>);
+        const merged = mergeSettingsDefaults(baseDef, loaded as Partial<SettingsFile>);
         this.state.settings = merged;
         if (JSON.stringify(merged) !== JSON.stringify(loaded)) {
           await this.atomicWrite('settings', merged);

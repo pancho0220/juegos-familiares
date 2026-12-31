@@ -2,6 +2,7 @@ import type {
   ActiveStateFile,
   AddDictionaryItemsResponse,
   ApiErrorBody,
+  AuthStatusResponse,
   BingoActiveState,
   DictionariesResponse,
   DictionaryItem,
@@ -77,6 +78,13 @@ function enqueueActiveState<T>(game: 'movie-guess' | 'bingo', task: () => Promis
 }
 
 export const api = {
+  getAuthStatus: () => request<AuthStatusResponse>('/api/auth/status'),
+  login: (user: string, password: string) =>
+    request<{ ok: boolean; user?: string; expiresAt?: number }>('/api/auth/login', {
+      method: 'POST',
+      body: JSON.stringify({ user, password }),
+    }),
+
   getHealth: () => request<HealthStatus>('/api/health'),
 
   getSettings: () => request<SettingsFile>('/api/settings'),
