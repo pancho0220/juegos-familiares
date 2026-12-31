@@ -147,6 +147,29 @@ export function validateSettingsPatch(patch: unknown): { ok: true; value: Settin
           result.movieGuess.defaultDifficulty = mg.defaultDifficulty;
         }
       }
+      if (mg.firstActorSec !== undefined) {
+        checkIntRange(mg.firstActorSec, 5, 120, 'movieGuess.firstActorSec', errors);
+        result.movieGuess.firstActorSec = mg.firstActorSec as number;
+      }
+      if (mg.relayActorSec !== undefined) {
+        checkIntRange(mg.relayActorSec, 5, 120, 'movieGuess.relayActorSec', errors);
+        result.movieGuess.relayActorSec = mg.relayActorSec as number;
+      }
+      if (mg.finalGuessSec !== undefined) {
+        checkIntRange(mg.finalGuessSec, 5, 120, 'movieGuess.finalGuessSec', errors);
+        result.movieGuess.finalGuessSec = mg.finalGuessSec as number;
+      }
+      if (mg.defaultTeamSize !== undefined) {
+        checkIntRange(mg.defaultTeamSize, 2, 20, 'movieGuess.defaultTeamSize', errors);
+        result.movieGuess.defaultTeamSize = mg.defaultTeamSize as number;
+      }
+      if (mg.melodyEnabled !== undefined) {
+        if (typeof mg.melodyEnabled !== 'boolean') {
+          errors.push('movieGuess.melodyEnabled debe ser booleano');
+        } else {
+          result.movieGuess.melodyEnabled = mg.melodyEnabled;
+        }
+      }
     }
   }
 

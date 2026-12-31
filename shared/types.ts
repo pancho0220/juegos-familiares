@@ -29,6 +29,11 @@ export interface MovieGuessSettings {
   swapWindowSec: number;
   defaultAttempts: number;
   defaultDifficulty: Difficulty;
+  firstActorSec: number;
+  relayActorSec: number;
+  finalGuessSec: number;
+  defaultTeamSize: number;
+  melodyEnabled: boolean;
 }
 
 export interface BingoSettings {
@@ -84,6 +89,7 @@ export interface MovieTeam {
   id: string;
   teamName: string;
   score: number;
+  memberCount?: number;
 }
 
 export interface MovieActiveState {
@@ -95,6 +101,14 @@ export interface MovieActiveState {
   usedMovieIds: string[];
   currentMovieId: string | null;
   currentDifficulty: Difficulty;
+  relayStep?: number;
+}
+
+export interface AuthStatusResponse {
+  authEnabled: boolean;
+  authenticated: boolean;
+  user?: string;
+  expiresAt?: number;
 }
 
 export interface BingoActiveState {

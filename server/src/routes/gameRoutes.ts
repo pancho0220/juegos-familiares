@@ -29,6 +29,15 @@ function isValidMovieState(input: unknown): input is MovieActiveState {
     ) {
       return false;
     }
+    if (
+      team.memberCount !== undefined &&
+      (typeof team.memberCount !== 'number' ||
+        !Number.isInteger(team.memberCount) ||
+        team.memberCount < 2 ||
+        team.memberCount > 20)
+    ) {
+      return false;
+    }
   }
   if (typeof s.attemptsPerTeam !== 'number' || !Number.isInteger(s.attemptsPerTeam) || s.attemptsPerTeam < 1 || s.attemptsPerTeam > 10) {
     return false;

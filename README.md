@@ -24,11 +24,17 @@ El participante se coloca de espaldas a la pantalla mientras el resto le da pist
 ### 2. Adivina la película *(teléfono descompuesto con mímica)*
 Juego por equipos donde solo el primer integrante ve la película en pantalla y debe actuarla en cadena hasta el último participante, quien intenta adivinarla.
 
-- **Equipos y rondas**: de `2` a `10` equipos con nombres editables, de `1` a `10` intentos por equipo (por defecto `3`) y rotación *round-robin*.
+- **Equipos, integrantes y rondas**: de `2` a `10` equipos con nombre y **cantidad de personas por equipo** (`2`–`20`, editable al inicio o durante la ronda), de `1` a `10` intentos por equipo (default `3`) y rotación *round-robin*.
 - **Modo por turno**: selección de `Niño` o `Adulto` en cada turno (con ícono de edición rápida por si pasa un niño o un adulto).
-- **Cortina antiespoilers**: cada película inicia siempre en estado **OCULTO**, se revela solo al primer jugador con animación dorada y vuelve a ocultarse durante la actuación.
+- **Cortina antiespoilers**: cada película inicia siempre en estado **OCULTO**, se revela solo al primer jugador con animación dorada y vuelve a ocultarse al comenzar la actuación.
 - **Cambio de película**: ventana configurable de `1 min` y límite de **máximo 2 cambios por turno** si el primer participante no conoce la película.
-- **Reglas en pantalla**: sin reloj de actuación, recordatorio visible *"Sin emitir palabras ni sonidos"*, cero repeticiones en toda la ronda, marcador editable por equipo y recuperación segura tras recarga (`Cmd+R` siempre regresa la tarjeta a oculto).
+- **Temporizador por relevos + melodía M1 progresiva**:
+  - **1.ª persona** (piensa y actúa): `X` segundos (default `25 s`, configurable).
+  - **Personas intermedias** (pasan la mímica): `Y` segundos cada una (default `15 s`, configurable).
+  - **Última persona** (adivina): `Z` segundos (default `25 s`, configurable).
+  - Indicador visual **`Van # / #`** con pasos numerados y botón manual **"Siguiente persona"** para avanzar antes si terminan rápido.
+  - Melodía de fondo **M1 (Concurso Clásico)** sintetizada en Web Audio que **acelera progresivamente en los últimos 5 segundos** y suena la campana doble al llegar a `0` (con botón de silenciar en pantalla y opción en Configuración).
+- **Reglas y recuperación**: recordatorio visible *"Sin emitir palabras ni sonidos"*, cero repeticiones en toda la ronda, marcador e integrantes editables y recuperación segura tras recarga (`REVEALED → HIDDEN`, reloj en pausa listo para continuar).
 
 ### 3. Bingo
 Sorteo numérico tradicional proyectado en pantalla con voz en español de México pre-generada.
@@ -132,8 +138,10 @@ Si necesitas personalizarlo (en local copiando `.env.example` a `.env`, o en Clo
 | `HOST` | `127.0.0.1` | Interfaz de red (`0.0.0.0` en Docker / Cloud Run). |
 | `PORT` | `4027` | Puerto HTTP (Cloud Run inyecta `8080` automáticamente). |
 | `DATA_DIR` | `server/data` | Carpeta donde se guardan los JSON mutables (p. ej. `/mnt/data` con bucket GCS). |
-| `ACCESS_USER` | `familia` | Usuario para protección básica HTTP. |
-| `ACCESS_PASSWORD` | *(vacío)* | Si se define, activa **HTTP Basic Auth** en toda la app y API (dejando `/healthz` abierto para Cloud Run). Si está vacío, queda desactivado. |
+| `ACCESS_USER` | `familia` | Usuario para el inicio de sesión. |
+| `ACCESS_PASSWORD` | *(vacío)* | Si se define, muestra la pantalla de acceso 2027 y protege la API y audios con sesión **JWT** en cookie `HttpOnly; SameSite=Lax`. Si está vacío, queda desactivado (modo local). |
+| `JWT_SECRET` | *(derivado)* | Semilla secreta para firmar los tokens JWT (`HS256`). Recomendado configurarla explícitamente en Cloud Run. |
+| `JWT_TTL_HOURS` | `168` | Vigencia del token JWT en horas (default `168` = 7 días). |
 
 ---
 
@@ -159,11 +167,12 @@ gcloud storage buckets create gs://juegos-familiares-data-TU_PROYECTO --location
 
 ### 3. Desplegar con el script incluido
 
-Con protección básica y persistencia en bucket:
+Con sesión JWT y persistencia en bucket:
 
 ```bash
 ACCESS_USER=familia \
 ACCESS_PASSWORD="TU_CLAVE_FAMILIAR" \
+JWT_SECRET="$(openssl rand -hex 32)" \
 GCS_BUCKET="juegos-familiares-data-TU_PROYECTO" \
 ./scripts/deploy-cloud-run.sh
 ```

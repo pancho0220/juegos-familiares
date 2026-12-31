@@ -65,16 +65,16 @@ async function main(): Promise<void> {
     audioDir,
     clientDistDir,
     bingoAudioStatus,
-    basicAuth: config.basicAuth,
+    auth: config.auth,
   });
 
   const server = app.listen(config.port, config.host, () => {
     const counts = store.getDictionaryCounts();
-    const authLabel = config.basicAuth
-      ? `ACTIVA (usuario: ${config.basicAuth.user})`
+    const authLabel = config.auth
+      ? `ACTIVA JWT (usuario: ${config.auth.user}, vigencia: ${config.auth.jwtTtlHours} h)`
       : 'DESACTIVADA (modo local)';
     console.log(`[Server] Juegos de Fin de Año 2027 listo en http://${config.host}:${config.port}`);
-    console.log(`[Server] Datos: ${dataDir} | Protección básica: ${authLabel}`);
+    console.log(`[Server] Datos: ${dataDir} | Sesión: ${authLabel}`);
     console.log(
       `[Server] General: Niño=${counts.general.nino}, Adulto=${counts.general.adulto} | Familiar: Niño=${counts.family.nino}, Adulto=${counts.family.adulto} | Películas: Niño=${counts.movies.nino}, Adulto=${counts.movies.adulto} | Audios Bingo: ${bingoAudioStatus.present}/${bingoAudioStatus.expected}`,
     );

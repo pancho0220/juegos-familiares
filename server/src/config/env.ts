@@ -1,16 +1,19 @@
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 
-export interface BasicAuthConfig {
+export interface AuthConfig {
   user: string;
   password: string;
+  jwtSecret: string;
+  jwtTtlHours: number;
 }
 
 export interface RuntimeConfig {
   host: string;
   port: number;
   dataDir: string;
-  basicAuth: BasicAuthConfig | null;
+  auth: AuthConfig | null;
 }
 
 /**
@@ -54,12 +57,24 @@ export function loadRuntimeConfig(
     : path.join(rootDir, 'server', 'data');
 
   const rawPassword = env.ACCESS_PASSWORD?.trim();
-  const basicAuth: BasicAuthConfig | null = rawPassword
-    ? {
-        user: env.ACCESS_USER?.trim() || 'familia',
-        password: rawPassword,
-      }
-    : null;
+  let auth: AuthConfig | null = null;
+  if (rawPassword) {
+    const user = env.ACCESS_USER?.trim() || 'familia';
+    const rawTtl = Number(env.JWT_TTL_HOURS ?? 168);
+    const jwtTtlHours = Number.isInteger(rawTtl) && rawTtl >= 1 && rawTtl <= 8760 ? rawTtl : 168;
+    const rawSecret = env.JWT_SECRET?.trim();
+    // Si JWT_SECRET no se pasó explícitamente, derivamos uno estable para no romper sesiones en reinicios
+    const jwtSecret =
+      rawSecret ||
+      crypto.createHash('sha256').update(`juegos-2027-jwt:${user}:${rawPassword}`).digest('hex');
 
-  return { host, port, dataDir, basicAuth };
+    auth = {
+      user,
+      password: rawPassword,
+      jwtSecret,
+      jwtTtlHours,
+    };
+  }
+
+  return { host, port, dataDir, auth };
 }
