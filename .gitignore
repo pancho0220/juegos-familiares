@@ -6,6 +6,8 @@ server/data/*.tmp
 server/data/*.bak
 logs/
 .venv/
+.env
+.env.local
 .DS_Store
 
 # Reportes intermedios de lluvia de ideas / revisión (se conserva docs/designs/)
