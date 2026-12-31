@@ -1,0 +1,3109 @@
+{
+  "schemaVersion": 1,
+  "general": [
+    {
+      "id": "10000000-0000-4000-8000-000000000001",
+      "text": "Perro",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000002",
+      "text": "Gato",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000003",
+      "text": "Elefante",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000004",
+      "text": "León",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000005",
+      "text": "Tigre",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000006",
+      "text": "Jirafa",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000007",
+      "text": "Mono",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000008",
+      "text": "Oso",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000009",
+      "text": "Conejo",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000010",
+      "text": "Tortuga",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000011",
+      "text": "Pescado",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000012",
+      "text": "Tiburón",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000013",
+      "text": "Ballena",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000014",
+      "text": "Delfín",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000015",
+      "text": "Pulpo",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000016",
+      "text": "Rana",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000017",
+      "text": "Pato",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000018",
+      "text": "Gallina",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000019",
+      "text": "Pollo",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000020",
+      "text": "Vaca",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000021",
+      "text": "Caballo",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000022",
+      "text": "Cerdo",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000023",
+      "text": "Oveja",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000024",
+      "text": "Cabra",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000025",
+      "text": "Burro",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000026",
+      "text": "Ratón",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000027",
+      "text": "Ardilla",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000028",
+      "text": "Zorro",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000029",
+      "text": "Lobo",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000030",
+      "text": "Venado",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000031",
+      "text": "Águila",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000032",
+      "text": "Búho",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000033",
+      "text": "Loro",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000034",
+      "text": "Pingüino",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000035",
+      "text": "Flamenco",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000036",
+      "text": "Mariposa",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000037",
+      "text": "Abeja",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000038",
+      "text": "Hormiga",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000039",
+      "text": "Araña",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000040",
+      "text": "Caracol",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000041",
+      "text": "Catarina",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000042",
+      "text": "Cocodrilo",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000043",
+      "text": "Serpiente",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000044",
+      "text": "Canguro",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000045",
+      "text": "Panda",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000046",
+      "text": "Taco",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000047",
+      "text": "Pizza",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000048",
+      "text": "Hamburguesa",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000049",
+      "text": "Hot dog",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000050",
+      "text": "Helado",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000051",
+      "text": "Pastel",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000052",
+      "text": "Galleta",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000053",
+      "text": "Chocolate",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000054",
+      "text": "Paleta",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000055",
+      "text": "Chicle",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000056",
+      "text": "Dulce",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000057",
+      "text": "Manzana",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000058",
+      "text": "Plátano",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000059",
+      "text": "Sandía",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000060",
+      "text": "Fresa",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000061",
+      "text": "Uva",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000062",
+      "text": "Naranja",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000063",
+      "text": "Limón",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000064",
+      "text": "Mango",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000065",
+      "text": "Piña",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000066",
+      "text": "Melón",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000067",
+      "text": "Pera",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000068",
+      "text": "Cereza",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000069",
+      "text": "Zanahoria",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000070",
+      "text": "Elote",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000071",
+      "text": "Papa frita",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000072",
+      "text": "Arroz",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000073",
+      "text": "Frijoles",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000074",
+      "text": "Sopa",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000075",
+      "text": "Pan",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000076",
+      "text": "Leche",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000077",
+      "text": "Agua",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000078",
+      "text": "Jugo",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000079",
+      "text": "Huevo",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000080",
+      "text": "Queso",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000081",
+      "text": "Jamón",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000082",
+      "text": "Gelatina",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000083",
+      "text": "Palomitas",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000084",
+      "text": "Dona",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000085",
+      "text": "Churro",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000086",
+      "text": "Casa",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000087",
+      "text": "Cama",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000088",
+      "text": "Silla",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000089",
+      "text": "Mesa",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000090",
+      "text": "Sofá",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000091",
+      "text": "Puerta",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000092",
+      "text": "Ventana",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000093",
+      "text": "Espejo",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000094",
+      "text": "Lámpara",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000095",
+      "text": "Reloj",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000096",
+      "text": "Teléfono",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000097",
+      "text": "Televisión",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000098",
+      "text": "Computadora",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000099",
+      "text": "Control remoto",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000100",
+      "text": "Llave",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000101",
+      "text": "Cuchara",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000102",
+      "text": "Tenedor",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000103",
+      "text": "Vaso",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000104",
+      "text": "Plato",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000105",
+      "text": "Olla",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000106",
+      "text": "Escoba",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000107",
+      "text": "Almohada",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000108",
+      "text": "Cobija",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000109",
+      "text": "Toalla",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000110",
+      "text": "Cepillo de dientes",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000111",
+      "text": "Jabón",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000112",
+      "text": "Peine",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000113",
+      "text": "Mochila",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000114",
+      "text": "Lápiz",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000115",
+      "text": "Borrador",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000116",
+      "text": "Cuaderno",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000117",
+      "text": "Libro",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000118",
+      "text": "Tijeras",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000119",
+      "text": "Pegamento",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000120",
+      "text": "Crayola",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000121",
+      "text": "Paraguas",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000122",
+      "text": "Linterna",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000123",
+      "text": "Cámara",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000124",
+      "text": "Regalo",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000125",
+      "text": "Velas",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000126",
+      "text": "Zapato",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000127",
+      "text": "Tenis",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000128",
+      "text": "Calcetín",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000129",
+      "text": "Pantalón",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000130",
+      "text": "Camisa",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000131",
+      "text": "Vestido",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000132",
+      "text": "Falda",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000133",
+      "text": "Suéter",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000134",
+      "text": "Chamarra",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000135",
+      "text": "Sombrero",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000136",
+      "text": "Gorra",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000137",
+      "text": "Bufanda",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000138",
+      "text": "Guantes",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000139",
+      "text": "Lentes",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000140",
+      "text": "Corona",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000141",
+      "text": "Pijama",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000142",
+      "text": "Traje de baño",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000143",
+      "text": "Botas",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000144",
+      "text": "Carro",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000145",
+      "text": "Camión",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000146",
+      "text": "Tren",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000147",
+      "text": "Avión",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000148",
+      "text": "Helicóptero",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000149",
+      "text": "Barco",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000150",
+      "text": "Submarino",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000151",
+      "text": "Bicicleta",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000152",
+      "text": "Patineta",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000153",
+      "text": "Cohete",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000154",
+      "text": "Motocicleta",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000155",
+      "text": "Ambulancia",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000156",
+      "text": "Escuela",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000157",
+      "text": "Parque",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000158",
+      "text": "Playa",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000159",
+      "text": "Zoológico",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000160",
+      "text": "Circo",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000161",
+      "text": "Cine",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000162",
+      "text": "Hospital",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000163",
+      "text": "Tienda",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000164",
+      "text": "Sol",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000165",
+      "text": "Luna",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000166",
+      "text": "Estrella",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000167",
+      "text": "Nube",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000168",
+      "text": "Lluvia",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000169",
+      "text": "Arcoíris",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000170",
+      "text": "Nieve",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000171",
+      "text": "Viento",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000172",
+      "text": "Fuego",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000173",
+      "text": "Montaña",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000174",
+      "text": "Árbol",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000175",
+      "text": "Flor",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000176",
+      "text": "Piñata",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000177",
+      "text": "Globo",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000178",
+      "text": "Árbol de Navidad",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000179",
+      "text": "Santa Claus",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000180",
+      "text": "Muñeco de nieve",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000181",
+      "text": "Reyes Magos",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000182",
+      "text": "Pelota",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000183",
+      "text": "Muñeca",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000184",
+      "text": "Robot",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000185",
+      "text": "Rompecabezas",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000186",
+      "text": "Columpio",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000187",
+      "text": "Resbaladilla",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000188",
+      "text": "Cometa",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000189",
+      "text": "Guitarra",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000190",
+      "text": "Tambor",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000191",
+      "text": "Piano",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000192",
+      "text": "Trompeta",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000193",
+      "text": "Payaso",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000194",
+      "text": "Mago",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000195",
+      "text": "Pirata",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000196",
+      "text": "Princesa",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000197",
+      "text": "Superhéroe",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000198",
+      "text": "Dinosaurio",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000199",
+      "text": "Unicornio",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000200",
+      "text": "Dragón",
+      "difficulty": "nino"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000201",
+      "text": "Tamales",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000202",
+      "text": "Pozole",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000203",
+      "text": "Ponche navideño",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000204",
+      "text": "Rosca de Reyes",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000205",
+      "text": "Trompo al pastor",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000206",
+      "text": "Guacamole",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000207",
+      "text": "Quesadilla",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000208",
+      "text": "Chilaquiles",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000209",
+      "text": "Esquites",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000210",
+      "text": "Agua de horchata",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000211",
+      "text": "Agua de jamaica",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000212",
+      "text": "Enchiladas",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000213",
+      "text": "Chiles en nogada",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000214",
+      "text": "Mole poblano",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000215",
+      "text": "Cochinita pibil",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000216",
+      "text": "Birria",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000217",
+      "text": "Barbacoa",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000218",
+      "text": "Carnitas",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000219",
+      "text": "Sopes",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000220",
+      "text": "Tlacoyo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000221",
+      "text": "Huarache",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000222",
+      "text": "Tostada",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000223",
+      "text": "Ceviche",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000224",
+      "text": "Aguachile",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000225",
+      "text": "Pambazo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000226",
+      "text": "Torta ahogada",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000227",
+      "text": "Flautas",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000228",
+      "text": "Gorditas",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000229",
+      "text": "Empanada",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000230",
+      "text": "Pan de muerto",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000231",
+      "text": "Concha de vainilla",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000232",
+      "text": "Bolillo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000233",
+      "text": "Buñuelos",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000234",
+      "text": "Arroz con leche",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000235",
+      "text": "Flan napolitano",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000236",
+      "text": "Capirotada",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000237",
+      "text": "Atole",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000238",
+      "text": "Champurrado",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000239",
+      "text": "Café de olla",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000240",
+      "text": "Chocolate abuelita",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000241",
+      "text": "Camote asado",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000242",
+      "text": "Jícama con chile",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000243",
+      "text": "Mangonada",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000244",
+      "text": "Paleta de hielo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000245",
+      "text": "Recalentado",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000246",
+      "text": "Mariachi",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000247",
+      "text": "Día de Muertos",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000248",
+      "text": "Catrina",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000249",
+      "text": "Alebrije",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000250",
+      "text": "Chichén Itzá",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000251",
+      "text": "Xochimilco",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000252",
+      "text": "Lucha libre",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000253",
+      "text": "Posada navideña",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000254",
+      "text": "Pastorela",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000255",
+      "text": "Colación",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000256",
+      "text": "Villancico",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000257",
+      "text": "Fuegos artificiales",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000258",
+      "text": "Uvas de medianoche",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000259",
+      "text": "Brindis de Año Nuevo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000260",
+      "text": "Maleta en Año Nuevo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000261",
+      "text": "Guelaguetza",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000262",
+      "text": "Voladores de Papantla",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000263",
+      "text": "Trajinera",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000264",
+      "text": "Molcajete",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000265",
+      "text": "Metate",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000266",
+      "text": "Rebozo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000267",
+      "text": "Sarape",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000268",
+      "text": "Piñata de siete picos",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000269",
+      "text": "Calavera literaria",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000270",
+      "text": "Quetzalcóatl",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000271",
+      "text": "Lotería mexicana",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000272",
+      "text": "Balero",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000273",
+      "text": "Trompo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000274",
+      "text": "Yoyo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000275",
+      "text": "Canicas",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000276",
+      "text": "Serenata",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000277",
+      "text": "Zócalo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000278",
+      "text": "Ángel de la Independencia",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000279",
+      "text": "Teotihuacán",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000280",
+      "text": "Palenque",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000281",
+      "text": "Acapulco",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000282",
+      "text": "Cancún",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000283",
+      "text": "Guanajuato",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000284",
+      "text": "Oaxaca",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000285",
+      "text": "Guadalajara",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000286",
+      "text": "Monterrey",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000287",
+      "text": "Puebla",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000288",
+      "text": "Mérida",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000289",
+      "text": "Veracruz",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000290",
+      "text": "Chapultepec",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000291",
+      "text": "Coco",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000292",
+      "text": "Toy Story",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000293",
+      "text": "Shrek",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000294",
+      "text": "Encanto",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000295",
+      "text": "Buscando a Nemo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000296",
+      "text": "Mi Villano Favorito",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000297",
+      "text": "El Rey León",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000298",
+      "text": "Frozen",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000299",
+      "text": "Ratatouille",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000300",
+      "text": "Intensamente",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000301",
+      "text": "Monsters Inc",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000302",
+      "text": "Los Increíbles",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000303",
+      "text": "Cars",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000304",
+      "text": "Up una aventura de altura",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000305",
+      "text": "Wall-E",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000306",
+      "text": "Kung Fu Panda",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000307",
+      "text": "Cómo entrenar a tu dragón",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000308",
+      "text": "La Era de Hielo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000309",
+      "text": "Madagascar",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000310",
+      "text": "Zootopia",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000311",
+      "text": "Moana",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000312",
+      "text": "Aladdín",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000313",
+      "text": "La Bella y la Bestia",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000314",
+      "text": "La Sirenita",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000315",
+      "text": "Mulán",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000316",
+      "text": "Hércules",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000317",
+      "text": "Tarzán",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000318",
+      "text": "Bichos",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000319",
+      "text": "Valiente",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000320",
+      "text": "Soul",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000321",
+      "text": "Harry Potter",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000322",
+      "text": "El Señor de los Anillos",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000323",
+      "text": "Star Wars",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000324",
+      "text": "Jurassic Park",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000325",
+      "text": "Volver al Futuro",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000326",
+      "text": "E.T. el Extraterrestre",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000327",
+      "text": "Mi Pobre Angelito",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000328",
+      "text": "Matilda",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000329",
+      "text": "Charlie y la fábrica de chocolate",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000330",
+      "text": "Jumanji",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000331",
+      "text": "Piratas del Caribe",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000332",
+      "text": "Spider-Man",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000333",
+      "text": "Batman",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000334",
+      "text": "El Chavo del Ocho",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000335",
+      "text": "Cantinflas",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000336",
+      "text": "Bombero",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000337",
+      "text": "Astronauta",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000338",
+      "text": "Veterinario",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000339",
+      "text": "Cocinero",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000340",
+      "text": "Maestro",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000341",
+      "text": "Futbolista",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000342",
+      "text": "Arquitecto",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000343",
+      "text": "Ingeniero",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000344",
+      "text": "Carpintero",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000345",
+      "text": "Mecánico",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000346",
+      "text": "Dentista",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000347",
+      "text": "Enfermera",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000348",
+      "text": "Piloto",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000349",
+      "text": "Fotógrafo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000350",
+      "text": "Periodista",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000351",
+      "text": "Músico",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000352",
+      "text": "Pintor",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000353",
+      "text": "Escultor",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000354",
+      "text": "Panadero",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000355",
+      "text": "Florista",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000356",
+      "text": "Jardinero",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000357",
+      "text": "Bibliotecario",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000358",
+      "text": "Detective",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000359",
+      "text": "Científico",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000360",
+      "text": "Arqueólogo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000361",
+      "text": "Sobremesa eterna",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000362",
+      "text": "Propósitos de Año Nuevo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000363",
+      "text": "Intercambio de regalos",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000364",
+      "text": "Amigo secreto",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000365",
+      "text": "Karaoke",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000366",
+      "text": "Ajedrez",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000367",
+      "text": "Dominó",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000368",
+      "text": "Serpientes y escaleras",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000369",
+      "text": "Turista Mundial",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000370",
+      "text": "Basta",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000371",
+      "text": "Escondidillas",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000372",
+      "text": "Las traes",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000373",
+      "text": "Brincar la cuerda",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000374",
+      "text": "Béisbol",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000375",
+      "text": "Básquetbol",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000376",
+      "text": "Natación",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000377",
+      "text": "Ciclismo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000378",
+      "text": "Boxeo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000379",
+      "text": "Clavados",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000380",
+      "text": "Maratón",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000381",
+      "text": "Camarón que se duerme se lo lleva la corriente",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000382",
+      "text": "Más vale pájaro en mano que cien volando",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000383",
+      "text": "Al que madruga Dios lo ayuda",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000384",
+      "text": "A caballo regalado no se le ve colmillo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000385",
+      "text": "En boca cerrada no entran moscas",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000386",
+      "text": "No hay mal que por bien no venga",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000387",
+      "text": "Perro que ladra no muerde",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000388",
+      "text": "Ojos que no ven corazón que no siente",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000389",
+      "text": "Al que a buen árbol se arrima buena sombra le cobija",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000390",
+      "text": "Del plato a la boca se cae la sopa",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000391",
+      "text": "Agua que no has de beber déjala correr",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000392",
+      "text": "Tanto va el cántaro al agua hasta que se rompe",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000393",
+      "text": "Más sabe el diablo por viejo que por diablo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000394",
+      "text": "Barriga llena corazón contento",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000395",
+      "text": "Cuando el río suena agua lleva",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000396",
+      "text": "Dime con quién andas y te diré quién eres",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000397",
+      "text": "El que mucho abarca poco aprieta",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000398",
+      "text": "Haz el bien sin mirar a quién",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000399",
+      "text": "Lo barato sale caro",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000400",
+      "text": "Matar dos pájaros de un tiro",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000401",
+      "text": "No todo lo que brilla es oro",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000402",
+      "text": "Quien siembra vientos cosecha tempestades",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000403",
+      "text": "Zapatero a tus zapatos",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000404",
+      "text": "A falta de pan tortillas",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000405",
+      "text": "A otro perro con ese hueso",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000406",
+      "text": "Árbol que nace torcido jamás su tronco endereza",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000407",
+      "text": "Cada loco con su tema",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000408",
+      "text": "Cada oveja con su pareja",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000409",
+      "text": "Contigo pan y cebolla",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000410",
+      "text": "De tal palo tal astilla",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000411",
+      "text": "Donde hubo fuego cenizas quedan",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000412",
+      "text": "El león no es como lo pintan",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000413",
+      "text": "El que busca encuentra",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000414",
+      "text": "El que no arriesga no gana",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000415",
+      "text": "El que ríe al último ríe mejor",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000416",
+      "text": "En casa de herrero azadón de palo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000417",
+      "text": "Hierba mala nunca muere",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000418",
+      "text": "La curiosidad mató al gato",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000419",
+      "text": "La práctica hace al maestro",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000420",
+      "text": "Más vale tarde que nunca",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000421",
+      "text": "Más vale prevenir que lamentar",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000422",
+      "text": "Muerto el perro se acabó la rabia",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000423",
+      "text": "No dejes para mañana lo que puedes hacer hoy",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000424",
+      "text": "No hay peor ciego que el que no quiere ver",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000425",
+      "text": "Obras son amores y no buenas razones",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000426",
+      "text": "Para todo mal mezcal y para todo bien también",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000427",
+      "text": "Piedra que rueda no cría musgo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000428",
+      "text": "Quien tiene boca se equivoca",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000429",
+      "text": "Sarna con gusto no pica",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000430",
+      "text": "Si el río hace ruido es que agua lleva",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000431",
+      "text": "Una golondrina no hace verano",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000432",
+      "text": "Ver la paja en el ojo ajeno",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000433",
+      "text": "A palabras necias oídos sordos",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000434",
+      "text": "Al mal tiempo buena cara",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000435",
+      "text": "Cría fama y échate a dormir",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000436",
+      "text": "Como el perro de las dos tortas",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000437",
+      "text": "Dar el avión",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000438",
+      "text": "Ponerse las pilas",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000439",
+      "text": "Hacerse pato",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000440",
+      "text": "Caer el veinte",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000441",
+      "text": "Andar en la luna",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000442",
+      "text": "Echar la casa por la ventana",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000443",
+      "text": "Tirar la toalla",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000444",
+      "text": "Romper el hielo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000445",
+      "text": "Buscarle tres pies al gato",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000446",
+      "text": "Aguja en un pajar",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000447",
+      "text": "Aguas con eso",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000448",
+      "text": "Ni modo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000449",
+      "text": "¡Qué padre!",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000450",
+      "text": "¡Qué oso!",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000451",
+      "text": "Estar en las nubes",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000452",
+      "text": "Dar el gatazo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000453",
+      "text": "Echar un taco de ojo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000454",
+      "text": "Hacerla de emoción",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000455",
+      "text": "Irse como hilo de media",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000456",
+      "text": "Meter la pata",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000457",
+      "text": "No tener pelos en la lengua",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000458",
+      "text": "Pasar la noche en vela",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000459",
+      "text": "Quedarse de a seis",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000460",
+      "text": "Sacar las garras",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000461",
+      "text": "Tener mucha galleta",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000462",
+      "text": "Valer oro molido",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000463",
+      "text": "Dar en el clavo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000464",
+      "text": "Estar como pez en el agua",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000465",
+      "text": "Hablar hasta por los codos",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000466",
+      "text": "Llevar la batuta",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000467",
+      "text": "No dar pie con bola",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000468",
+      "text": "Poner el grito en el cielo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000469",
+      "text": "Quedarse helado",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000470",
+      "text": "Verle el lado amable",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000471",
+      "text": "Eclipse solar",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000472",
+      "text": "Gravedad",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000473",
+      "text": "Fotosíntesis",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000474",
+      "text": "Democracia",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000475",
+      "text": "Nostalgia",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000476",
+      "text": "Resiliencia",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000477",
+      "text": "Paciencia",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000478",
+      "text": "Intuición",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000479",
+      "text": "Paradoja",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000480",
+      "text": "Volcán",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000481",
+      "text": "Terremoto",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000482",
+      "text": "Huracán",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000483",
+      "text": "Constelación",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000484",
+      "text": "Galaxia",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000485",
+      "text": "Telescopio",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000486",
+      "text": "Microscopio",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000487",
+      "text": "Brújula",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000488",
+      "text": "Imán",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000489",
+      "text": "Electricidad",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000490",
+      "text": "Reciclaje",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000491",
+      "text": "Energía solar",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000492",
+      "text": "Inteligencia artificial",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000493",
+      "text": "Videollamada",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000494",
+      "text": "Contraseña",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000495",
+      "text": "Batería baja",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000496",
+      "text": "Modo avión",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000497",
+      "text": "Sarcasmo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000498",
+      "text": "Empatía",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000499",
+      "text": "Creatividad",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000500",
+      "text": "Improvisación",
+      "difficulty": "adulto"
+    }
+  ],
+  "family": [
+    {
+      "id": "20000000-0000-4000-8000-000000000001",
+      "text": "Casa de los abuelos",
+      "difficulty": "nino"
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000002",
+      "text": "Foto familiar",
+      "difficulty": "nino"
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000003",
+      "text": "Cena de Año Nuevo",
+      "difficulty": "nino"
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000004",
+      "text": "Los primos jugando",
+      "difficulty": "nino"
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000005",
+      "text": "El tío que cuenta chistes",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000006",
+      "text": "Recalentado del primero",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000007",
+      "text": "Pelea por el último tamal",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000008",
+      "text": "El grupo de WhatsApp familiar",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000009",
+      "text": "Llegar tarde a la cena",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000010",
+      "text": "Guardar el tupper sin devolverlo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000011",
+      "text": "La despedida de una hora en la puerta",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000012",
+      "text": "Quién trae el hielo esta vez",
+      "difficulty": "adulto"
+    }
+  ],
+  "movies": [
+    {
+      "id": "30000000-0000-4000-8000-000000000001",
+      "text": "Coco",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000002",
+      "text": "Toy Story",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000003",
+      "text": "Shrek",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000004",
+      "text": "Encanto",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000005",
+      "text": "Buscando a Nemo",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000006",
+      "text": "Frozen",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000007",
+      "text": "El Rey León",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000008",
+      "text": "Cars",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000009",
+      "text": "Mi Villano Favorito",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000010",
+      "text": "Intensamente",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000011",
+      "text": "Monsters Inc",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000012",
+      "text": "Los Increíbles",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000013",
+      "text": "Up: Una aventura de altura",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000014",
+      "text": "Wall-E",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000015",
+      "text": "Ratatouille",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000016",
+      "text": "Kung Fu Panda",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000017",
+      "text": "Cómo entrenar a tu dragón",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000018",
+      "text": "La Era de Hielo",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000019",
+      "text": "Madagascar",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000020",
+      "text": "Zootopia",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000021",
+      "text": "Moana",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000022",
+      "text": "Aladdín",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000023",
+      "text": "La Bella y la Bestia",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000024",
+      "text": "La Sirenita",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000025",
+      "text": "Mulán",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000026",
+      "text": "Hércules",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000027",
+      "text": "Tarzán",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000028",
+      "text": "Bichos",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000029",
+      "text": "Valiente",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000030",
+      "text": "Enredados",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000031",
+      "text": "Luca",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000032",
+      "text": "Red",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000033",
+      "text": "Soul",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000034",
+      "text": "Ralph el Demoledor",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000035",
+      "text": "Grandes Héroes",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000036",
+      "text": "Sing: Ven y canta",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000037",
+      "text": "Hotel Transylvania",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000038",
+      "text": "Super Mario Bros: La película",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000039",
+      "text": "Minions",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000040",
+      "text": "Pinocho",
+      "difficulty": "nino"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000041",
+      "text": "Titanic",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000042",
+      "text": "Parque Jurásico (Jurassic Park)",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000043",
+      "text": "Volver al Futuro",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000044",
+      "text": "Harry Potter y la piedra filosofal",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000045",
+      "text": "El Señor de los Anillos",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000046",
+      "text": "Star Wars (La Guerra de las Galaxias)",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000047",
+      "text": "E.T. el Extraterrestre",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000048",
+      "text": "Mi Pobre Angelito",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000049",
+      "text": "Matilda",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000050",
+      "text": "Charlie y la fábrica de chocolate",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000051",
+      "text": "Jumanji",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000052",
+      "text": "Piratas del Caribe",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000053",
+      "text": "El Hombre Araña (Spider-Man)",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000054",
+      "text": "Batman",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000055",
+      "text": "Superman",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000056",
+      "text": "Los Vengadores",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000057",
+      "text": "Iron Man",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000058",
+      "text": "Pantera Negra",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000059",
+      "text": "Guardianes de la Galaxia",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000060",
+      "text": "Avatar",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000061",
+      "text": "Forrest Gump",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000062",
+      "text": "Rocky",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000063",
+      "text": "Karate Kid",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000064",
+      "text": "Los Cazafantasmas",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000065",
+      "text": "Indiana Jones",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000066",
+      "text": "Hombres de Negro (Men in Black)",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000067",
+      "text": "Matrix",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000068",
+      "text": "El Quinto Elemento",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000069",
+      "text": "Interstellar",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000070",
+      "text": "Gravedad",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000071",
+      "text": "La Máscara",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000072",
+      "text": "Todopoderoso",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000073",
+      "text": "Una noche en el museo",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000074",
+      "text": "Escuela de Rock",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000075",
+      "text": "Chicas Pesadas",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000076",
+      "text": "El Diablo Viste a la Moda",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000077",
+      "text": "Legalmente Rubia",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000078",
+      "text": "La Propuesta",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000079",
+      "text": "Diario de una Princesa",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000080",
+      "text": "Juego de Gemelas",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000081",
+      "text": "El Grinch",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000082",
+      "text": "El Expreso Polar",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000083",
+      "text": "Elf",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000084",
+      "text": "Un viernes de locos",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000085",
+      "text": "Papá por siempre",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000086",
+      "text": "Náufrago",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000087",
+      "text": "La Vida es Bella",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000088",
+      "text": "En busca de la felicidad",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000089",
+      "text": "Misión Imposible",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000090",
+      "text": "Rápidos y Furiosos",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000091",
+      "text": "Transformers",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000092",
+      "text": "King Kong",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000093",
+      "text": "Godzilla",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000094",
+      "text": "Tiburón",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000095",
+      "text": "El Mago de Oz",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000096",
+      "text": "Mary Poppins",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000097",
+      "text": "La Novicia Rebelde",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000098",
+      "text": "Vaselina (Grease)",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000099",
+      "text": "Nosotros los Nobles",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000100",
+      "text": "No se aceptan devoluciones",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000101",
+      "text": "Cantinflas / El Padrecito",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000102",
+      "text": "Gladiador",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000103",
+      "text": "La La Land",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000104",
+      "text": "Ghost: La sombra del amor",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000105",
+      "text": "¿Y dónde están las rubias?",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000106",
+      "text": "Cantando bajo la lluvia",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000107",
+      "text": "Una Pareja de Idiotas",
+      "difficulty": "adulto"
+    },
+    {
+      "id": "30000000-0000-4000-8000-000000000108",
+      "text": "Psicosis",
+      "difficulty": "adulto"
+    }
+  ]
+}

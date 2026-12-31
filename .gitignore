@@ -1,0 +1,14 @@
+node_modules/
+client/dist/
+server/dist/
+server/data/*.json
+server/data/*.tmp
+server/data/*.bak
+logs/
+.venv/
+.DS_Store
+
+# Reportes intermedios de lluvia de ideas / revisión (se conserva docs/designs/)
+concepts_brief.md
+design_draft.md
+*_report.md

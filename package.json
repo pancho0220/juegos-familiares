@@ -1,0 +1,20 @@
+{
+  "name": "juegos-fin-anio-2027",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,client -c cyan,yellow \"npm -w server run dev\" \"npm -w client run dev\"",
+    "build": "npm -w client run build && npm -w server run build",
+    "start": "./scripts/start.sh",
+    "typecheck": "npm -w client run typecheck && npm -w server run typecheck",
+    "test": "npm -w server run test && npm -w client run test",
+    "generate:bingo-audio": ".venv/bin/python scripts/generate-bingo-audio.py"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordGuess": {
+    "baseDurationSec": 60,
+    "easyBonusSec": 20,
+    "countdownSec": 5,
+    "debounceMs": 500,
+    "familyRatioPct": 25,
+    "noRepeat24h": false,
+    "defaultDifficulty": "adulto"
+  },
+  "movieGuess": {
+    "swapWindowSec": 60,
+    "defaultAttempts": 3,
+    "defaultDifficulty": "adulto"
+  },
+  "bingo": {
+    "defaultMaxNumber": 90,
+    "defaultIntervalSec": 4
+  }
+}
