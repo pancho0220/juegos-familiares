@@ -67,7 +67,9 @@ juegos-familiares/
 │   ├── data/                   # Estado mutable local en JSON (ignorado por git)
 │   └── src/                    # API REST CRUD y JsonStore con escritura atómica (.tmp + rename)
 ├── shared/                     # Contratos TypeScript compartidos (shared/types.ts)
-├── scripts/                    # start.sh (caffeinate -di) y generate-bingo-audio.py (edge-tts)
+├── scripts/                    # start.sh (caffeinate -di), deploy-cloud-run.sh y generate-bingo-audio.py
+├── Dockerfile                  # Imagen multi-stage Node 22 para Cloud Run
+├── .env.example                # Plantilla opcional de variables de entorno
 └── docs/designs/               # Documento de diseño aprobado (juegos-fin-anio-2027.md)
 ```
 
@@ -116,6 +118,57 @@ python3 -m venv .venv
 .venv/bin/pip install -r scripts/requirements.txt
 npm run generate:bingo-audio
 ```
+
+---
+
+## Variables de entorno (opcionales)
+
+En local **no hace falta crear ningún archivo `.env`**: el servidor arranca automáticamente en `127.0.0.1:4027`, guarda datos en `server/data/` y no pide contraseña.
+
+Si necesitas personalizarlo (en local copiando `.env.example` a `.env`, o en Cloud Run mediante variables de entorno):
+
+| Variable | Default local | Uso |
+|---|---|---|
+| `HOST` | `127.0.0.1` | Interfaz de red (`0.0.0.0` en Docker / Cloud Run). |
+| `PORT` | `4027` | Puerto HTTP (Cloud Run inyecta `8080` automáticamente). |
+| `DATA_DIR` | `server/data` | Carpeta donde se guardan los JSON mutables (p. ej. `/mnt/data` con bucket GCS). |
+| `ACCESS_USER` | `familia` | Usuario para protección básica HTTP. |
+| `ACCESS_PASSWORD` | *(vacío)* | Si se define, activa **HTTP Basic Auth** en toda la app y API (dejando `/healthz` abierto para Cloud Run). Si está vacío, queda desactivado. |
+
+---
+
+## Despliegue en Google Cloud Run
+
+### 1. Autenticación y proyecto (una sola vez)
+
+Abre una nueva terminal (para cargar `gcloud` en el `PATH`) y ejecuta:
+
+```bash
+gcloud auth login
+gcloud config set project TU_PROJECT_ID
+gcloud services enable run.googleapis.com cloudbuild.googleapis.com artifactregistry.googleapis.com storage.googleapis.com
+```
+
+### 2. *(Opcional recomendado)* Crear bucket para persistir diccionarios y puntajes
+
+Sin bucket, el disco de Cloud Run es efímero (al dormirse la instancia vuelve a los `defaults/`). Para conservar palabras familiares y marcadores entre reinicios:
+
+```bash
+gcloud storage buckets create gs://juegos-familiares-data-TU_PROYECTO --location=us-central1
+```
+
+### 3. Desplegar con el script incluido
+
+Con protección básica y persistencia en bucket:
+
+```bash
+ACCESS_USER=familia \
+ACCESS_PASSWORD="TU_CLAVE_FAMILIAR" \
+GCS_BUCKET="juegos-familiares-data-TU_PROYECTO" \
+./scripts/deploy-cloud-run.sh
+```
+
+*(Si omites `GCS_BUCKET`, despliega con disco efímero; si omites `ACCESS_PASSWORD`, despliega sin contraseña. El script siempre fija `--max-instances=1` para evitar escrituras simultáneas sobre los JSON.)*
 
 ---
 

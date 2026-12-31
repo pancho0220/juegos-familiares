@@ -1,0 +1,14 @@
+.git
+.gitignore
+.venv
+.env
+.env.*
+!.env.example
+node_modules
+client/dist
+server/dist
+server/data
+logs
+docs
+*.md
+.DS_Store

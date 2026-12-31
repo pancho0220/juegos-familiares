@@ -1,7 +1,9 @@
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import express, { type Express, type NextFunction, type Request, type Response } from 'express';
 import type { HealthStatus } from '../../shared/types.js';
+import type { BasicAuthConfig } from './config/env.js';
 import type { JsonStore } from './storage/jsonStore.js';
 import { createContentRoutes } from './routes/contentRoutes.js';
 import { createGameRoutes } from './routes/gameRoutes.js';
@@ -11,7 +13,48 @@ export interface CreateAppOptions {
   audioDir: string;
   clientDistDir: string;
   bingoAudioStatus?: HealthStatus['bingoAudio'];
+  basicAuth?: BasicAuthConfig | null;
   now?: () => number;
+}
+
+function timingSafeTextEqual(a: string, b: string): boolean {
+  const hashA = crypto.createHash('sha256').update(a).digest();
+  const hashB = crypto.createHash('sha256').update(b).digest();
+  return crypto.timingSafeEqual(hashA, hashB);
+}
+
+function createBasicAuthMiddleware(auth: BasicAuthConfig) {
+  return (req: Request, res: Response, next: NextFunction): void => {
+    const header = req.headers.authorization;
+    if (header && header.startsWith('Basic ')) {
+      try {
+        const decoded = Buffer.from(header.slice(6).trim(), 'base64').toString('utf8');
+        const sep = decoded.indexOf(':');
+        if (sep >= 0) {
+          const user = decoded.slice(0, sep);
+          const password = decoded.slice(sep + 1);
+          if (timingSafeTextEqual(user, auth.user) && timingSafeTextEqual(password, auth.password)) {
+            next();
+            return;
+          }
+        }
+      } catch {
+        // cabecera mal formada -> responder 401
+      }
+    }
+
+    res.setHeader('WWW-Authenticate', 'Basic realm="Juegos de Fin de Ano 2027", charset="UTF-8"');
+    if (req.path.startsWith('/api')) {
+      res.status(401).json({
+        error: {
+          code: 'UNAUTHORIZED',
+          message: 'Se requiere autenticación básica para acceder.',
+        },
+      });
+      return;
+    }
+    res.status(401).type('text/plain; charset=utf-8').send('Acceso protegido. Ingresa usuario y contraseña.');
+  };
 }
 
 export function createApp({
@@ -19,9 +62,20 @@ export function createApp({
   audioDir,
   clientDistDir,
   bingoAudioStatus,
+  basicAuth,
   now,
 }: CreateAppOptions): Express {
   const app = express();
+  app.set('trust proxy', 1);
+
+  // Sonda ligera abierta para Cloud Run / balanceadores (sin exponer datos ni diccionarios)
+  app.get('/healthz', (_req, res) => {
+    res.status(200).json({ ok: true });
+  });
+
+  if (basicAuth) {
+    app.use(createBasicAuthMiddleware(basicAuth));
+  }
 
   app.use(express.json({ limit: '1mb' }));
 

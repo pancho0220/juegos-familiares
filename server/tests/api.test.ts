@@ -4,6 +4,7 @@ import path from 'node:path';
 import request from 'supertest';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { createApp } from '../src/app.js';
+import { loadRuntimeConfig } from '../src/config/env.js';
 import { JsonStore } from '../src/storage/jsonStore.js';
 
 describe('API REST CRUD (Fase 1)', () => {
@@ -265,5 +266,61 @@ describe('API REST CRUD (Fase 1)', () => {
 
     const missing = await request(app).get('/audio/bingo/999.mp3').expect(404);
     expect(missing.body.error.code).toBe('AUDIO_NOT_FOUND');
+  });
+
+  it('protege rutas con Basic Auth solo cuando está configurado y deja /healthz abierto', async () => {
+    const audioDir = path.join(tmpDir, 'audio');
+    await fs.mkdir(audioDir, { recursive: true });
+    await fs.writeFile(path.join(audioDir, '001.mp3'), Buffer.alloc(4096, 0x42));
+
+    const app = createApp({
+      store,
+      audioDir,
+      clientDistDir: path.join(tmpDir, 'dist'),
+      basicAuth: { user: 'familia', password: 'fiesta:2027' },
+    });
+
+    // Sonda de Cloud Run siempre accesible sin credenciales
+    const healthz = await request(app).get('/healthz').expect(200);
+    expect(healthz.body).toEqual({ ok: true });
+
+    // Sin credenciales -> 401 con WWW-Authenticate
+    const noAuth = await request(app).get('/api/settings').expect(401);
+    expect(noAuth.headers['www-authenticate']).toContain('Basic');
+    expect(noAuth.body.error.code).toBe('UNAUTHORIZED');
+
+    await request(app).get('/audio/bingo/001.mp3').expect(401);
+
+    // Contraseña incorrecta -> 401
+    await request(app).get('/api/settings').auth('familia', 'incorrecta').expect(401);
+
+    // Credenciales válidas (incluyendo ':' en la contraseña) -> 200
+    const okApi = await request(app).get('/api/settings').auth('familia', 'fiesta:2027').expect(200);
+    expect(okApi.body.wordGuess.baseDurationSec).toBe(60);
+
+    await request(app).get('/audio/bingo/001.mp3').auth('familia', 'fiesta:2027').expect(200);
+  });
+
+  it('loadRuntimeConfig mantiene defaults locales seguros y prioriza entorno sobre .env', async () => {
+    const localDefaults = loadRuntimeConfig(tmpDir, {});
+    expect(localDefaults.host).toBe('127.0.0.1');
+    expect(localDefaults.port).toBe(4027);
+    expect(localDefaults.dataDir).toBe(path.join(tmpDir, 'server', 'data'));
+    expect(localDefaults.basicAuth).toBeNull();
+
+    await fs.writeFile(
+      path.join(tmpDir, '.env'),
+      'HOST=0.0.0.0\nPORT=8080\nDATA_DIR=/mnt/data\nACCESS_USER=invitados\nACCESS_PASSWORD="clave-secreta"\n',
+    );
+    const fromEnvFile = loadRuntimeConfig(tmpDir, {});
+    expect(fromEnvFile.host).toBe('0.0.0.0');
+    expect(fromEnvFile.port).toBe(8080);
+    expect(fromEnvFile.dataDir).toBe('/mnt/data');
+    expect(fromEnvFile.basicAuth).toEqual({ user: 'invitados', password: 'clave-secreta' });
+
+    // process.env tiene prioridad sobre .env
+    const overridden = loadRuntimeConfig(tmpDir, { HOST: '127.0.0.1', ACCESS_PASSWORD: '' });
+    expect(overridden.host).toBe('127.0.0.1');
+    expect(overridden.basicAuth).toBeNull();
   });
 });
